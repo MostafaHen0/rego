@@ -1,0 +1,34 @@
+{
+    "name": "SOURCE DREAM",
+    "description": "سورس رودريجو لصنع بوتات حمايه بجميع المميزات❤️",
+    "repository": "https://github.com/Elnagar8",
+    "logo": "https://telegra.ph/file/988bef30bca1baaca1669.jpg",
+    "keywords": [
+    "python3",
+    "telegram",
+    "bot",
+    "mongodb",
+    "Group-Manager-bot",
+    "pyrogram"
+    ],
+    "website": "https://t.me/FA9SH",
+    "success_url": "https://t.me/S150D",
+    "stack": "container",
+    "env": {
+        "TOKEN": {
+            "description": "7009941896:AAF4ou1DH2j_GGjO5Dqc_6cz3nZNSYs4d_w",
+            "required": true
+        },
+        "SESSION": {
+            "description": "BAAAAAAAAQ3om1_m29DCncWm-xdRVQs98X7vAjDeqYkFo6WDvIPj57ZqoGYJBEiKg-Osnxpjx2gpOG97SdCtXrTiudmuaxCzSbVixqrZO06Fs3Jfzf1j5ZUandMdLIy2TSUed6yvUa88-GESRUueD7s6lx_YghjuGss_Sf-xcPcShPdND22gNiZj9Np8jFU6HbQ6wx3l8JnRTvjYblnB0n15G5a6n7UegCUzVRepO3-h1lCOyq8iS0YwarmpaoBUrCc-ogeyiI5XJTYTd2KL1-sxLaPlLvmk1im_BkiF0BdaZWu2G3XAiTOVwdExTHO2-8OfmfbP1cYhvDhpxS5vjjLG_hkcWAAAAAAAACcPAA",
+            "required": true
+        },
+        "sudoers": {
+            "description": "6518477179",
+            "required": true
+        }
+    }
+}
+
+
+
